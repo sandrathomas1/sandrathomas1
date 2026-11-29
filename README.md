@@ -1,7 +1,8 @@
 
 <h2>Hi there 👋, I'm Sandra Thomas</h2>
-
-**Software Developer | Frappe & ERPNext Specialist**
+<p>
+  <strong>Software Developer | Frappe & ERPNext Specialist</strong>
+</p>
 
 I'm a **Software Developer and Senior Techno-Functional Consultant** with experience in developing, customizing and implementing enterprise business applications using **Frappe Framework and ERPNext**.
 
@@ -15,7 +16,6 @@ I enjoy transforming complex business requirements into practical software solut
 - 📝 Contributor to **ERPNext Documentation, User Guides & SOPs**
 - 💬 Ask me about **Frappe, ERPNext, ERP Deployments & Integrations**
 
----
 <p>
 <a href="https://www.linkedin.com/in/sandrathomas404">
 <img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=58A6FF" alt="LinkedIn"/>
@@ -100,8 +100,6 @@ I enjoy transforming complex business requirements into practical software solut
 </tr>
 </table>
 
----
-
 
 
 <!-- ================================================= -->
@@ -183,7 +181,6 @@ I enjoy transforming complex business requirements into practical software solut
 </tr>
 </table>
 
----
 
 <!-- ================================================= -->
 <!-- FEATURED PROJECTS                                 -->
@@ -333,7 +330,7 @@ Implemented ERPNext CRM to streamline customer management, lead generation and v
 </tr>
 </table>
 
----
+
 
 <!-- ================================================= -->
 <!-- PROFESSIONAL EXPERIENCE                           -->
@@ -425,7 +422,6 @@ Implemented ERPNext CRM to streamline customer management, lead generation and v
 
 </table>
 
----
 
 <!-- ================================================= -->
 <!-- EDUCATION & CERTIFICATION                         -->
@@ -464,7 +460,6 @@ Puthuppady
 </tr>
 </table>
 
----
 
 
 ## 📊 GitHub Statistics
@@ -498,7 +493,6 @@ Puthuppady
 <!-- ================================================= -->
 
 
----
 
 ### 🤝 Let's Connect
 
