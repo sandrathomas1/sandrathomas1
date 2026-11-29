@@ -1,5 +1,4 @@
 
-
 <!-- PROFILE INTRODUCTION -->
 
 <h1 align="left">Hi 👋, I'm Sandra Thomas</h1>
@@ -26,6 +25,12 @@
   </a>
 </p>
 
+<!-- PROFILE VISITOR COUNTER -->
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=sandrathomas1&label=PROFILE%20VISITORS&color=0891B2&style=for-the-badge" alt="Profile Visitors"/>
+</p>
+
 ---
 
 <!-- ABOUT ME -->
@@ -45,11 +50,6 @@ I enjoy transforming complex business requirements into practical software solut
 - 💬 Ask me about **Frappe, ERPNext, ERP Deployments & Integrations**
 
 ---
-
-
-
-
-
 
 <!-- ================================================= -->
 <!-- DASHBOARD | Edit numbers and descriptions here    -->
@@ -119,8 +119,6 @@ I enjoy transforming complex business requirements into practical software solut
 </td>
 </tr>
 </table>
-
-
 
 <!-- ================================================= -->
 <!-- TECHNOLOGIES                                      -->
@@ -200,7 +198,6 @@ I enjoy transforming complex business requirements into practical software solut
 </td>
 </tr>
 </table>
-
 
 <!-- ================================================= -->
 <!-- FEATURED PROJECTS                                 -->
@@ -350,8 +347,6 @@ Implemented ERPNext CRM to streamline customer management, lead generation and v
 </tr>
 </table>
 
-
-
 <!-- ================================================= -->
 <!-- PROFESSIONAL EXPERIENCE                           -->
 <!-- Company badges and names link to official sites   -->
@@ -442,7 +437,6 @@ Implemented ERPNext CRM to streamline customer management, lead generation and v
 
 </table>
 
-
 <!-- ================================================= -->
 <!-- EDUCATION & CERTIFICATION                         -->
 <!-- ================================================= -->
@@ -466,7 +460,7 @@ Puthuppady
 </td>
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/CERTIFIED-7C3AED?style=flat-square&logo=udemy&logoColor=white" alt="Certification"/>
+<img src="https://img.shields.io/badge/CERTIFICATIONS-7C3AED?style=flat-square" alt="Certifications"/>
 
 ### 📜 ERPGulf Training for Accountants
 
@@ -476,11 +470,19 @@ Puthuppady
 
 [View Certificate ↗](https://www.udemy.com/certificate/UC-c23d9088-5b68-48cf-b6fb-dd1f32b8f5b6/)
 
+---
+
+### ☁️ Google Cloud Skills Boost
+
+<a href="https://www.skills.google/public_profiles/403d20c3-052e-48a2-be0d-c5bdc5ce0856/badges/30006970">
+  <img src="https://img.shields.io/badge/Google_Cloud-Skills_Boost-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Skills Boost Badge"/>
+</a>
+
+[View Google Cloud Badge ↗](https://www.skills.google/public_profiles/403d20c3-052e-48a2-be0d-c5bdc5ce0856/badges/30006970)
+
 </td>
 </tr>
 </table>
-
-
 
 ## 📊 GitHub Statistics
 
@@ -506,13 +508,9 @@ Puthuppady
   />
 </p>
 
-
-
 <!-- ================================================= -->
 <!-- CONTACT                                           -->
 <!-- ================================================= -->
-
-
 
 ### 🤝 Let's Connect
 
@@ -535,4 +533,3 @@ Interested in discussing **Frappe, ERPNext, Python development, enterprise appli
 <p align="center">
   <sub>💻 Thanks for visiting my GitHub profile. Feel free to explore my repositories!</sub>
 </p>
-
