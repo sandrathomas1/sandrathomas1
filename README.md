@@ -497,26 +497,28 @@ Puthuppady
 <!-- CONTACT                                           -->
 <!-- ================================================= -->
 
-<div align="center">
+
+---
 
 ### 🤝 Let's Connect
 
-Interested in discussing **Frappe, ERPNext, enterprise applications, automation or integrations**?
+Interested in discussing **Frappe, ERPNext, Python development, enterprise applications, automation or integrations?**
 
-<br/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sandrathomas404">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="mailto:sandrathomass404@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/sandra_._theresa/">
+    <img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+</p>
 
-<a href="https://www.linkedin.com/in/sandrathomas404">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:sandrathomass404@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://www.instagram.com/sandra_._theresa/">
-<img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
+<p align="center">
+  <sub>💻 Thanks for visiting my GitHub profile. Feel free to explore my repositories!</sub>
+</p>
 
-<br/><br/>
-
-<sub>Thanks for visiting my GitHub profile.</sub>
-
-</div>
