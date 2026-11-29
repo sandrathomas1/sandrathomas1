@@ -1,17 +1,21 @@
 
-<!-- ================================================= -->
-<!-- SANDRA THOMAS | GITHUB PROFILE README             -->
-<!-- Theme: Dark GitHub UI with Cyan, Green, Amber,    -->
-<!-- and Purple accents                                -->
-<!-- All portfolio information is editable in code     -->
-<!-- ================================================= -->
-
 <h2>Hi there 👋, I'm Sandra Thomas</h2>
 
 **Software Developer | Frappe & ERPNext Specialist**
 
-Building scalable enterprise applications, automating workflows and integrating business solutions using **Python, Frappe, ERPNext and Vue.js**.
+I'm a **Software Developer and Senior Techno-Functional Consultant** with experience in developing, customizing and implementing enterprise business applications using **Frappe Framework and ERPNext**.
 
+I enjoy transforming complex business requirements into practical software solutions through custom development, workflow automation and third-party integrations.
+
+- 🔭 Currently working as a **Senior Techno-Functional Consultant**
+- ⚙️ Specialized in **Custom DocTypes, Scripts, Reports, Print Formats & Workflows**
+- 💻 Experienced in **Python, JavaScript, Vue.js, Frappe & ERPNext**
+- 🔗 Working with **REST APIs, Meta WhatsApp Business API & Payment Gateways**
+- 🚀 Experienced in **ERPNext Implementation, Deployment & Technical Support**
+- 📝 Contributor to **ERPNext Documentation, User Guides & SOPs**
+- 💬 Ask me about **Frappe, ERPNext, ERP Deployments & Integrations**
+
+---
 <p>
 <a href="https://www.linkedin.com/in/sandrathomas404">
 <img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=58A6FF" alt="LinkedIn"/>
@@ -25,6 +29,7 @@ Building scalable enterprise applications, automating workflows and integrating 
 </p>
 
 <br/>
+
 
 <!-- ================================================= -->
 <!-- DASHBOARD | Edit numbers and descriptions here    -->
@@ -97,25 +102,7 @@ Building scalable enterprise applications, automating workflows and integrating 
 
 ---
 
-<!-- ================================================= -->
-<!-- ABOUT ME                                          -->
-<!-- ================================================= -->
 
-### 👩‍💻 About Me
-
-I'm a **Software Developer and Senior Techno-Functional Consultant** with experience in developing, customizing and implementing enterprise business applications using **Frappe Framework and ERPNext**.
-
-I enjoy transforming complex business requirements into practical software solutions through custom development, workflow automation and third-party integrations.
-
-- 🔭 Currently working as a **Senior Techno-Functional Consultant**
-- ⚙️ Specialized in **Custom DocTypes, Scripts, Reports, Print Formats & Workflows**
-- 💻 Experienced in **Python, JavaScript, Vue.js, Frappe & ERPNext**
-- 🔗 Working with **REST APIs, Meta WhatsApp Business API & Payment Gateways**
-- 🚀 Experienced in **ERPNext Implementation, Deployment & Technical Support**
-- 📝 Contributor to **ERPNext Documentation, User Guides & SOPs**
-- 💬 Ask me about **Frappe, ERPNext, ERP Deployments & Integrations**
-
----
 
 <!-- ================================================= -->
 <!-- TECHNOLOGIES                                      -->
@@ -479,28 +466,32 @@ Puthuppady
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=sandrathomas1&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true"
-    alt="Sandra's GitHub Stats"
+    src="https://github-readme-stats.vercel.app/api?username=sandrathomas1&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true"
+    alt="GitHub Statistics"
     height="180"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandrathomas1&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Top Languages"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandrathomas1&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"
+    alt="Top Programming Languages"
     height="180"
   />
 </p>
 
+## 🔥 GitHub Contribution Streak
+
 <p align="center">
   <img
     src="https://streak-stats.demolab.com?user=sandrathomas1&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak Stats"
-    width="70%"
+    alt="GitHub Contribution Streak"
   />
 </p>
+
+
 
 <!-- ================================================= -->
 <!-- CONTACT                                           -->
