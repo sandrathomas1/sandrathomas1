@@ -479,6 +479,29 @@ Puthuppady
 
 ---
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=sandrathomas1&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true"
+    alt="Sandra's GitHub Stats"
+    height="180"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandrathomas1&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+    height="180"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=sandrathomas1&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak Stats"
+    width="70%"
+  />
+</p>
+
 <!-- ================================================= -->
 <!-- CONTACT                                           -->
 <!-- ================================================= -->
