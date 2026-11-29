@@ -1,37 +1,51 @@
 
-<!-- CONNECT WITH ME -->
-<h3>🤝 Connect with me</h3>
+
+<!-- PROFILE INTRODUCTION -->
+
+<h1 align="left">Hi 👋, I'm Sandra Thomas</h1>
+
+<h3 align="left">
+  Software Developer | Frappe & ERPNext Specialist
+</h3>
+
+<p align="left">
+  Passionate about building business applications, ERP solutions and software integrations.
+</p>
+
+<!-- SOCIAL LINKS -->
 
 <p align="left">
   <a href="https://www.linkedin.com/in/sandrathomas404">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:sandrathomass404@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://www.instagram.com/sandra_._theresa/">
-    <img src="https://img.shields.io/badge/INSTAGRAM-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+    <img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </p>
 
 ---
 
 <!-- ABOUT ME -->
-<h3>👩‍💻 About Me</h3>
+
+<h3 align="left">👩‍💻 About Me</h3>
 
 I'm a **Software Developer and Senior Techno-Functional Consultant** with experience in developing, customizing and implementing enterprise business applications using **Frappe Framework and ERPNext**.
 
 I enjoy transforming complex business requirements into practical software solutions through custom development, workflow automation and third-party integrations.
 
-- 🔭 Currently working as a **Senior Techno-Functional Consultant**.
-- ⚙️ Specialized in **Custom DocTypes, Scripts, Reports, Print Formats & Workflows**.
-- 💻 Experienced in **Python, JavaScript, Vue.js, Frappe & ERPNext**.
-- 🔗 Working with **REST APIs, Meta WhatsApp Business API & Payment Gateways**.
-- 🚀 Experienced in **ERPNext Implementation, Deployment & Technical Support**.
-- 📝 Contributor to **ERPNext Documentation, User Guides & SOPs**.
-- 💬 Ask me about **Frappe, ERPNext, ERP Deployments & Integrations**.
+- 🔭 Currently working as a **Senior Techno-Functional Consultant**
+- ⚙️ Specialized in **Custom DocTypes, Scripts, Reports, Print Formats & Workflows**
+- 💻 Experienced in **Python, JavaScript, Vue.js, Frappe & ERPNext**
+- 🔗 Working with **REST APIs, Meta WhatsApp Business API & Payment Gateways**
+- 🚀 Experienced in **ERPNext Implementation, Deployment & Technical Support**
+- 📝 Contributor to **ERPNext Documentation, User Guides & SOPs**
+- 💬 Ask me about **Frappe, ERPNext, ERP Deployments & Integrations**
 
 ---
+
 
 
 
